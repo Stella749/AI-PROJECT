@@ -1,0 +1,7 @@
+flask
+tensorflow
+librosa
+soundfile
+numpy
+scikit-learn
+gunicorn
